@@ -291,16 +291,17 @@ DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 5. Hafta\nSon
 END:VEVENT
 BEGIN:VEVENT
 UID:e34fa38927a56b447b77caf4@fenerbahce-calendar
-DTSTAMP:20261109T005507Z
+DTSTAMP:20261130T024507Z
+LAST-MODIFIED:20261130T024507Z
+SEQUENCE:1
 SUMMARY:Fenerbahçe - Erzurumspor FK
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART:20261129T160000Z
 DTEND:20261129T181500Z
 STATUS:CONFIRMED
-LOCATION:Chobanı Stadyumu Fb Şükrü Saracoğlu Spor Kompleksi
-DESCRIPTION:Futbol · Trendyol Süper Lig · 13. Hafta\nKaynak: TFF (Türki
- ye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pageId=29&macI
- d=317898
+DESCRIPTION:Futbol · Trendyol Süper Lig · 13. Hafta\nSonuç: 3-0\nKaynak
+ : TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?p
+ ageId=29&macId=317898
 END:VEVENT
 BEGIN:VEVENT
 UID:c69a6385cc41add0c885b979@fenerbahce-calendar
