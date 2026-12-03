@@ -320,15 +320,17 @@ DESCRIPTION:Basketbol · EuroLeague · 14. Hafta\nSonuç: 77-83\nKaynak: Eu
 END:VEVENT
 BEGIN:VEVENT
 UID:ed60d5efce2f636d5f7802cc@fenerbahce-calendar
-DTSTAMP:20261108T003635Z
+DTSTAMP:20261203T210057Z
+LAST-MODIFIED:20261203T210057Z
+SEQUENCE:1
 SUMMARY:Fenerbahçe - Crvena Zvezda
 CATEGORIES:Fenerbahçe,Basketbol,EuroLeague
 DTSTART:20261203T174500Z
 DTEND:20261203T194500Z
 STATUS:CONFIRMED
 LOCATION:Ulker Sports And Event Hall
-DESCRIPTION:Basketbol · EuroLeague · 15. Hafta\nKaynak: EuroLeague Basket
- ball
+DESCRIPTION:Basketbol · EuroLeague · 15. Hafta\nSonuç: 95-85\nKaynak: Eu
+ roLeague Basketball
 END:VEVENT
 BEGIN:VEVENT
 UID:f29f1d9d0cd350f621e806ca@fenerbahce-calendar
