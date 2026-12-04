@@ -768,18 +768,17 @@ DESCRIPTION:Basketbol · EuroLeague · 19. Hafta\nKaynak: EuroLeague Basket
 END:VEVENT
 BEGIN:VEVENT
 UID:56c6d28e8fd2a3062e258fa3@fenerbahce-calendar
-DTSTAMP:20261109T005507Z
+DTSTAMP:20261204T104035Z
+LAST-MODIFIED:20261204T104035Z
+SEQUENCE:1
 SUMMARY:Yukatel Denizli Basket - Fenerbahçe
 CATEGORIES:Fenerbahçe,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
+DTSTART:20261226T100000Z
+DTEND:20261226T120000Z
+STATUS:CONFIRMED
 LOCATION:Pamukkale Üniversitesi Spor Salonu\, Denizli
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 13. Haft
- a\nMaç saati henüz açıklanmadı\; takvimde tüm gün etkinliği olarak
-  görünür. Saat kesinleşince etkinlik otomatik güncellenir.\nKaynak: T
- BF (Türkiye Basketbol Federasyonu)
+ a\nYayın: beINSports\nKaynak: TBF (Türkiye Basketbol Federasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:f8bc7451e9e8c19eb2da8a95@fenerbahce-calendar
