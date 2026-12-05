@@ -448,18 +448,17 @@ DESCRIPTION:Basketbol · EuroLeague · 20. Hafta\nKaynak: EuroLeague Basket
 END:VEVENT
 BEGIN:VEVENT
 UID:c08cceaa7d53532de8e151b3@fenerbahce-calendar
-DTSTAMP:20261108T003635Z
+DTSTAMP:20261205T025551Z
+LAST-MODIFIED:20261205T025551Z
+SEQUENCE:1
 SUMMARY:Fenerbahçe - Galatasaray
 CATEGORIES:Fenerbahçe,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
+DTSTART:20270102T123000Z
+DTEND:20270102T143000Z
+STATUS:CONFIRMED
 LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 14. Haft
- a\nMaç saati henüz açıklanmadı\; takvimde tüm gün etkinliği olarak
-  görünür. Saat kesinleşince etkinlik otomatik güncellenir.\nKaynak: T
- BF (Türkiye Basketbol Federasyonu)
+ a\nYayın: beINSports\nKaynak: TBF (Türkiye Basketbol Federasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:8d4271c3bc38580c77aa93c2@fenerbahce-calendar
@@ -475,18 +474,17 @@ DESCRIPTION:Basketbol · EuroLeague · 21. Hafta\nKaynak: EuroLeague Basket
 END:VEVENT
 BEGIN:VEVENT
 UID:7666e1da5a3bca6f9353aea3@fenerbahce-calendar
-DTSTAMP:20261108T003635Z
+DTSTAMP:20261205T025551Z
+LAST-MODIFIED:20261205T025551Z
+SEQUENCE:1
 SUMMARY:Esenler Erokspor - Fenerbahçe
 CATEGORIES:Fenerbahçe,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
+DTSTART:20270109T173000Z
+DTEND:20270109T193000Z
+STATUS:CONFIRMED
 LOCATION:Beşiktaş Akatlar Spor Kompleksi\, İstanbul
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 15. Haft
- a\nMaç saati henüz açıklanmadı\; takvimde tüm gün etkinliği olarak
-  görünür. Saat kesinleşince etkinlik otomatik güncellenir.\nKaynak: T
- BF (Türkiye Basketbol Federasyonu)
+ a\nYayın: beINSports\nKaynak: TBF (Türkiye Basketbol Federasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:56ff03138af5365f840bbfba@fenerbahce-calendar
