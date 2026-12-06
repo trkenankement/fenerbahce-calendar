@@ -629,16 +629,18 @@ DESCRIPTION:Basketbol · EuroLeague · 15. Hafta\nSonuç: 95-85\nKaynak: Eu
 END:VEVENT
 BEGIN:VEVENT
 UID:c69a6385cc41add0c885b979@fenerbahce-calendar
-DTSTAMP:20261109T005507Z
+DTSTAMP:20261206T022253Z
+LAST-MODIFIED:20261206T022253Z
+SEQUENCE:1
 SUMMARY:İstanbul Başakşehir FK - Fenerbahçe
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART:20261205T160000Z
 DTEND:20261205T181500Z
 STATUS:CONFIRMED
 LOCATION:Başakşehir Fatih Terim\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 14. Hafta\nKaynak: TFF (Türki
- ye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pageId=29&macI
- d=317903
+DESCRIPTION:Futbol · Trendyol Süper Lig · 14. Hafta\nSonuç: 2-2\nKaynak
+ : TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?p
+ ageId=29&macId=317903
 END:VEVENT
 BEGIN:VEVENT
 UID:f29f1d9d0cd350f621e806ca@fenerbahce-calendar
