@@ -155,12 +155,15 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 5. Hafta\nSonuç: 0-0\nKaynak:
 END:VEVENT
 BEGIN:VEVENT
 UID:792a3d7df2e30480b11f2d25@fenerbahce-calendar
-DTSTAMP:20261109T005507Z
+DTSTAMP:20261207T051236Z
+LAST-MODIFIED:20261207T051236Z
+SEQUENCE:1
 SUMMARY:Fenerbahçe - Eyüpspor
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART:20260920T140000Z
 DTEND:20260920T161500Z
 STATUS:CONFIRMED
+LOCATION:Chobanı Stadyumu Fb Şükrü Saracoğlu Spor Kompleksi
 DESCRIPTION:Futbol · Trendyol Süper Lig · 6. Hafta\nSonuç: 8-0\nKaynak:
   TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pa
  geId=29&macId=317835
@@ -191,12 +194,15 @@ DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 2. Hafta\nSon
 END:VEVENT
 BEGIN:VEVENT
 UID:e51c7e73b32d5e24fb592dec@fenerbahce-calendar
-DTSTAMP:20261109T005507Z
+DTSTAMP:20261207T051236Z
+LAST-MODIFIED:20261207T051236Z
+SEQUENCE:1
 SUMMARY:Fenerbahçe - Corendon Alanyaspor
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART:20261017T160000Z
 DTEND:20261017T181500Z
 STATUS:CONFIRMED
+LOCATION:Chobanı Stadyumu Fb Şükrü Saracoğlu Spor Kompleksi
 DESCRIPTION:Futbol · Trendyol Süper Lig · 8. Hafta\nSonuç: 3-0\nKaynak:
   TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pa
  geId=29&macId=317853
@@ -215,24 +221,30 @@ DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 3. Hafta\nSon
 END:VEVENT
 BEGIN:VEVENT
 UID:11c4eafcaea0add0de5e2c47@fenerbahce-calendar
-DTSTAMP:20261109T005507Z
+DTSTAMP:20261207T051236Z
+LAST-MODIFIED:20261207T051236Z
+SEQUENCE:1
 SUMMARY:Galatasaray - Fenerbahçe
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART:20261026T183000Z
 DTEND:20261026T204500Z
 STATUS:CONFIRMED
+LOCATION:Ali Sami Yen Spor Kompleksi Rams Park\, İstanbul
 DESCRIPTION:Futbol · Trendyol Süper Lig · 9. Hafta\nSonuç: 2-1\nKaynak:
   TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pa
  geId=29&macId=317862
 END:VEVENT
 BEGIN:VEVENT
 UID:b3341e5adf1a7511321ee038@fenerbahce-calendar
-DTSTAMP:20261109T005507Z
+DTSTAMP:20261207T051236Z
+LAST-MODIFIED:20261207T051236Z
+SEQUENCE:1
 SUMMARY:Fenerbahçe - Göztepe
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART:20261031T160000Z
 DTEND:20261031T181500Z
 STATUS:CONFIRMED
+LOCATION:Chobanı Stadyumu Fb Şükrü Saracoğlu Spor Kompleksi
 DESCRIPTION:Futbol · Trendyol Süper Lig · 10. Hafta\nSonuç: 1-2\nKaynak
  : TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?p
  ageId=29&macId=317871
@@ -263,14 +275,15 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 11. Hafta\nSonuç: 0-5\nKaynak
 END:VEVENT
 BEGIN:VEVENT
 UID:149125af5e8e7316641750b0@fenerbahce-calendar
-DTSTAMP:20261122T011923Z
-LAST-MODIFIED:20261122T011923Z
-SEQUENCE:1
+DTSTAMP:20261207T051236Z
+LAST-MODIFIED:20261207T051236Z
+SEQUENCE:2
 SUMMARY:Kocaelispor - Fenerbahçe
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART:20261121T160000Z
 DTEND:20261121T181500Z
 STATUS:CONFIRMED
+LOCATION:Kocaeli Stadyumu\, Kocaeli
 DESCRIPTION:Futbol · Trendyol Süper Lig · 12. Hafta\nSonuç: 2-2\nKaynak
  : TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?p
  ageId=29&macId=317890
@@ -291,28 +304,30 @@ DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 5. Hafta\nSon
 END:VEVENT
 BEGIN:VEVENT
 UID:e34fa38927a56b447b77caf4@fenerbahce-calendar
-DTSTAMP:20261130T024507Z
-LAST-MODIFIED:20261130T024507Z
-SEQUENCE:1
+DTSTAMP:20261207T051236Z
+LAST-MODIFIED:20261207T051236Z
+SEQUENCE:2
 SUMMARY:Fenerbahçe - Erzurumspor FK
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART:20261129T160000Z
 DTEND:20261129T181500Z
 STATUS:CONFIRMED
+LOCATION:Chobanı Stadyumu Fb Şükrü Saracoğlu Spor Kompleksi
 DESCRIPTION:Futbol · Trendyol Süper Lig · 13. Hafta\nSonuç: 3-0\nKaynak
  : TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?p
  ageId=29&macId=317898
 END:VEVENT
 BEGIN:VEVENT
 UID:c69a6385cc41add0c885b979@fenerbahce-calendar
-DTSTAMP:20261207T023512Z
-LAST-MODIFIED:20261207T023512Z
-SEQUENCE:2
+DTSTAMP:20261207T051236Z
+LAST-MODIFIED:20261207T051236Z
+SEQUENCE:3
 SUMMARY:İstanbul Başakşehir FK - Fenerbahçe
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART:20261205T160000Z
 DTEND:20261205T181500Z
 STATUS:CONFIRMED
+LOCATION:Başakşehir Fatih Terim\, İstanbul
 DESCRIPTION:Futbol · Trendyol Süper Lig · 14. Hafta\nSonuç: 2-2\nKaynak
  : TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?p
  ageId=29&macId=317903
