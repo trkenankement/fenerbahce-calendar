@@ -305,15 +305,14 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 13. Hafta\nSonuç: 3-0\nKaynak
 END:VEVENT
 BEGIN:VEVENT
 UID:c69a6385cc41add0c885b979@fenerbahce-calendar
-DTSTAMP:20261206T022253Z
-LAST-MODIFIED:20261206T022253Z
-SEQUENCE:1
+DTSTAMP:20261207T023512Z
+LAST-MODIFIED:20261207T023512Z
+SEQUENCE:2
 SUMMARY:İstanbul Başakşehir FK - Fenerbahçe
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART:20261205T160000Z
 DTEND:20261205T181500Z
 STATUS:CONFIRMED
-LOCATION:Başakşehir Fatih Terim\, İstanbul
 DESCRIPTION:Futbol · Trendyol Süper Lig · 14. Hafta\nSonuç: 2-2\nKaynak
  : TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?p
  ageId=29&macId=317903
