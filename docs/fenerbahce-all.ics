@@ -658,15 +658,17 @@ DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 10. Haft
 END:VEVENT
 BEGIN:VEVENT
 UID:faa0ff513eeb1acd2b5c83b9@fenerbahce-calendar
-DTSTAMP:20261109T005507Z
+DTSTAMP:20261210T094346Z
+LAST-MODIFIED:20261210T094346Z
+SEQUENCE:1
 SUMMARY:Lask - Fenerbahçe
 CATEGORIES:Fenerbahçe,Futbol,UEFA Şampiyonlar Ligi
 DTSTART:20261209T200000Z
 DTEND:20261209T221500Z
 STATUS:CONFIRMED
 LOCATION:Oberösterreich Arena\, Linz
-DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 6. Hafta\nKay
- nak: UEFA
+DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 6. Hafta\nSon
+ uç: 2-2\nKaynak: UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:5fdac3e8bb9a9fc17a4e6f98@fenerbahce-calendar
@@ -769,6 +771,21 @@ STATUS:CONFIRMED
 LOCATION:Turkcell Basketball Development Center
 DESCRIPTION:Basketbol · EuroLeague · 19. Hafta\nKaynak: EuroLeague Basket
  ball
+END:VEVENT
+BEGIN:VEVENT
+UID:5b2911f9ae96a70148513b0b@fenerbahce-calendar
+DTSTAMP:20261210T094346Z
+LAST-MODIFIED:20261210T094346Z
+SEQUENCE:0
+SUMMARY:Fenerbahçe - Erzincan Futbol Yatırımları
+CATEGORIES:Fenerbahçe,Futbol,Ziraat Türkiye Kupası
+DTSTART:20261222T173000Z
+DTEND:20261222T194500Z
+STATUS:CONFIRMED
+LOCATION:Chobanı Stadyumu Fb Şükrü Saracoğlu Spor Kompleksi
+DESCRIPTION:Futbol · Ziraat Türkiye Kupası · 5. Tur\nKaynak: TFF (Türk
+ iye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pageId=29&mac
+ Id=376879
 END:VEVENT
 BEGIN:VEVENT
 UID:56c6d28e8fd2a3062e258fa3@fenerbahce-calendar

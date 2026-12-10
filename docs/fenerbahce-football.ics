@@ -319,15 +319,17 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 14. Hafta\nSonuç: 2-2\nKaynak
 END:VEVENT
 BEGIN:VEVENT
 UID:faa0ff513eeb1acd2b5c83b9@fenerbahce-calendar
-DTSTAMP:20261109T005507Z
+DTSTAMP:20261210T094346Z
+LAST-MODIFIED:20261210T094346Z
+SEQUENCE:1
 SUMMARY:Lask - Fenerbahçe
 CATEGORIES:Fenerbahçe,Futbol,UEFA Şampiyonlar Ligi
 DTSTART:20261209T200000Z
 DTEND:20261209T221500Z
 STATUS:CONFIRMED
 LOCATION:Oberösterreich Arena\, Linz
-DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 6. Hafta\nKay
- nak: UEFA
+DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 6. Hafta\nSon
+ uç: 2-2\nKaynak: UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:11895fb718cf80e2fd0e8550@fenerbahce-calendar
@@ -354,6 +356,21 @@ LOCATION:Recep Tayyip Erdoğan Stadyumu
 DESCRIPTION:Futbol · Trendyol Süper Lig · 16. Hafta\nKaynak: TFF (Türki
  ye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pageId=29&macI
  d=317920
+END:VEVENT
+BEGIN:VEVENT
+UID:5b2911f9ae96a70148513b0b@fenerbahce-calendar
+DTSTAMP:20261210T094346Z
+LAST-MODIFIED:20261210T094346Z
+SEQUENCE:0
+SUMMARY:Fenerbahçe - Erzincan Futbol Yatırımları
+CATEGORIES:Fenerbahçe,Futbol,Ziraat Türkiye Kupası
+DTSTART:20261222T173000Z
+DTEND:20261222T194500Z
+STATUS:CONFIRMED
+LOCATION:Chobanı Stadyumu Fb Şükrü Saracoğlu Spor Kompleksi
+DESCRIPTION:Futbol · Ziraat Türkiye Kupası · 5. Tur\nKaynak: TFF (Türk
+ iye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pageId=29&mac
+ Id=376879
 END:VEVENT
 BEGIN:VEVENT
 UID:80273bade791c6f4c4df3005@fenerbahce-calendar
