@@ -2,34 +2,56 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-pb33cAivBQ4p0Nm85G0OMT5J1pX0+IHY5hZ7ljcH7Tg='; style-src 'sha256-ZhS6P2t1mq5TRTejamSZr1XP+Lpo+o/wkTSx1oXN/wI='; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-LMw0TtiIUSzN0i/aSMJJnbSkuvzPcOaxDdbGwN/I9PY='; style-src 'sha256-QmMXSDzkUsdlqsGn1gGPxE0CzfyGljB1iHwmPP8We2Y='; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0B1F4B">
 <title>Fenerbahçe Maç Takvimi</title>
 <meta name="description" content="Fenerbahçe erkek futbol ve basketbol maçları için her gün otomatik güncellenen takvim aboneliği.">
 <meta property="og:title" content="Fenerbahçe Maç Takvimi">
 <meta property="og:description" content="Fenerbahçe erkek futbol ve basketbol maçları için her gün otomatik güncellenen takvim aboneliği.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
-<link rel="icon" href="data:,">
+<link rel="canonical" href="https://trkenankement.github.io/fenerbahce-calendar/">
+<meta property="og:url" content="https://trkenankement.github.io/fenerbahce-calendar/">
+<meta property="og:image" content="https://trkenankement.github.io/fenerbahce-calendar/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fenerbahçe Maç Takvimi: resmî olmayan taraftar takvimi">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%85%3C/text%3E%3C/svg%3E">
 <style>
 :root{--bg:#fff;--fg:#111;--muted:#666;--line:#e3e3e3;--card:#f7f7f7;--btn-bg:#111;--btn-fg:#fff;--warn:#b3261e}
 @media (prefers-color-scheme:dark){:root{--bg:#0e0e0e;--fg:#f2f2f2;--muted:#a0a0a0;--line:#2a2a2a;--card:#171717;--btn-bg:#f2f2f2;--btn-fg:#111;--warn:#ff8a80}}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-main{max-width:760px;margin:0 auto;padding:32px 16px 48px}
-h1{font-size:1.8rem;margin:0 0 .4rem}
+body{margin:0;border-top:6px solid var(--btn-bg);box-shadow:inset 0 3px var(--accent-2);background:var(--bg);color:var(--fg);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main,footer{max-width:760px;margin:0 auto;padding:32px 16px 0}
+footer{padding-bottom:48px;margin-top:1.5rem;border-top:1px solid var(--line)}
+details.donate,details.howto{margin-top:1rem}
+details>summary{cursor:pointer;font-weight:600}
+h1{font-size:1.8rem;margin:0}
+.subtitle{margin:0 0 .8rem;color:var(--muted);font-weight:600}
 h2{font-size:1.15rem;margin:2rem 0 .6rem}
 h3{margin:0;font-size:1.05rem}
 a{color:inherit}
 .feed{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:14px 16px;margin:10px 0}
 .feed p{margin:.15rem 0 .7rem;color:var(--muted)}
-.btn{display:inline-block;padding:9px 14px;border-radius:10px;background:var(--btn-bg);color:var(--btn-fg);text-decoration:none;font-weight:600}
+.feed .coverage{margin-top:-.4rem;font-size:.9rem}
+.btn{display:inline-flex;align-items:center;box-sizing:border-box;min-height:44px;padding:9px 14px;border-radius:10px;background:var(--btn-bg);color:var(--btn-fg);text-decoration:none;font-weight:600}
 .actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.badge{display:inline-block;margin-left:.4rem;padding:0 .5rem;border:1px solid currentColor;border-radius:999px;font-size:.75rem;font-weight:600;vertical-align:middle}
+.feed .alt{display:flex;flex-wrap:wrap;align-items:center;gap:0 .35rem;margin:.4rem 0 0;font-size:.9rem}
+.alt a,.alt button,a.dl{display:inline-flex;align-items:center;min-height:44px}
+details>summary{padding:10px 0}
+.alt span{margin-right:.2rem}
+button.link{border:0;padding:0;background:none;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
+.status{display:block;min-height:1.2em;font-size:.9rem;font-weight:600}
 [data-platform="android"] .for-apple,[data-platform="apple"] .for-google{display:none}
 ul.how{margin:.2rem 0 .6rem;padding-left:1.2rem}
 .how li{margin:.35rem 0}
-a:focus-visible{outline:3px solid #888;outline-offset:2px}
+button:focus-visible,a:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+summary:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+.btn:focus-visible{outline-color:var(--fg)}
 code{display:block;margin-top:.7rem;padding:8px 10px;border-radius:8px;background:var(--bg);border:1px solid var(--line);font-size:.85rem;word-break:break-all}
 ul.matches{list-style:none;margin:0;padding:0}
 .matches li{padding:10px 0;border-bottom:1px solid var(--line)}
@@ -42,39 +64,55 @@ ul.matches{list-style:none;margin:0;padding:0}
 .donate-row div{flex:1;min-width:220px}
 button.btn{border:0;font:inherit;font-weight:600;cursor:pointer;margin-top:.7rem}
 .feed .note{margin:1rem 0 0;font-size:.9rem}
+:root{--btn-bg:#0B1F4B;--btn-fg:#FFED00;--accent-2:#FFED00}
+@media (prefers-color-scheme:dark){:root{--btn-bg:#FFED00;--btn-fg:#0B1F4B}}
 </style>
 </head>
 <body>
 <main>
 <h1>Fenerbahçe Maç Takvimi</h1>
+<p class="subtitle">Resmî olmayan taraftar takvimi</p>
 <p>Erkek A takım futbol ve basketbol maçları. Takvim her gün otomatik güncellenir; bir kez abone olmanız yeterli.</p>
-<p class="muted" id="stats">GitHub'da <strong>0</strong> takipçi · <strong>1</strong> yıldız</p>
 <p id="stale" class="warn" role="alert" hidden></p>
 <h2>Takvime abone ol</h2>
+<p class="pick">Yalnızca birini seçin; "Tüm maçlar" futbol ve basketbolu birlikte içerir.</p>
+<section class="feed" id="all"><h3>Tüm maçlar <span class="badge">Önerilen</span></h3><p>Fenerbahçe erkek futbol ve basketbol takımlarının maçları</p><p class="coverage">Futbol: Süper Lig, Türkiye Kupası, Süper Kupa ve UEFA kupaları. Basketbol: Süper Lig, kupalar ve EuroLeague/EuroCup.</p><div class="actions"><a class="btn for-apple" data-feed="fenerbahce-all.ics" href="fenerbahce-all.ics">Apple Takvim'e ekle</a><a class="btn for-google" data-google="fenerbahce-all.ics" href="fenerbahce-all.ics" target="_blank" rel="noopener noreferrer">Google Takvim'e ekle</a></div><p class="alt"><span>Başka bir takvim mi kullanıyorsunuz?</span> <a data-google="fenerbahce-all.ics" href="fenerbahce-all.ics" target="_blank" rel="noopener noreferrer" aria-label="Google Takvim'e ekle">Google</a> · <a data-feed="fenerbahce-all.ics" href="fenerbahce-all.ics" aria-label="Apple Takvim'e ekle">Apple</a> · <a data-outlook="fenerbahce-all.ics" data-name="Fenerbahçe Tüm Maçlar" href="fenerbahce-all.ics" target="_blank" rel="noopener noreferrer" aria-label="Outlook'a ekle">Outlook</a> · <button type="button" class="link" data-copy="fenerbahce-all.ics" data-status="copied-all">Bağlantıyı kopyala</button> · <a class="dl" href="fenerbahce-all.ics" download>.ics indir</a></p><span class="status" id="copied-all" role="status" aria-live="polite"></span><code data-url="fenerbahce-all.ics">fenerbahce-all.ics</code></section>
+<section class="feed" id="football"><h3>Futbol</h3><p>Fenerbahçe erkek futbol takımının maçları</p><p class="coverage">Futbol: Süper Lig, Türkiye Kupası, Süper Kupa ve UEFA kupaları.</p><div class="actions"><a class="btn for-apple" data-feed="fenerbahce-football.ics" href="fenerbahce-football.ics">Apple Takvim'e ekle</a><a class="btn for-google" data-google="fenerbahce-football.ics" href="fenerbahce-football.ics" target="_blank" rel="noopener noreferrer">Google Takvim'e ekle</a></div><p class="alt"><span>Başka bir takvim mi kullanıyorsunuz?</span> <a data-google="fenerbahce-football.ics" href="fenerbahce-football.ics" target="_blank" rel="noopener noreferrer" aria-label="Google Takvim'e ekle">Google</a> · <a data-feed="fenerbahce-football.ics" href="fenerbahce-football.ics" aria-label="Apple Takvim'e ekle">Apple</a> · <a data-outlook="fenerbahce-football.ics" data-name="Fenerbahçe Futbol Maçları" href="fenerbahce-football.ics" target="_blank" rel="noopener noreferrer" aria-label="Outlook'a ekle">Outlook</a> · <button type="button" class="link" data-copy="fenerbahce-football.ics" data-status="copied-football">Bağlantıyı kopyala</button> · <a class="dl" href="fenerbahce-football.ics" download>.ics indir</a></p><span class="status" id="copied-football" role="status" aria-live="polite"></span><code data-url="fenerbahce-football.ics">fenerbahce-football.ics</code></section>
+<section class="feed" id="basketball"><h3>Basketbol</h3><p>Fenerbahçe erkek basketbol takımının maçları</p><p class="coverage">Basketbol: Süper Lig, kupalar ve EuroLeague/EuroCup.</p><div class="actions"><a class="btn for-apple" data-feed="fenerbahce-basketball.ics" href="fenerbahce-basketball.ics">Apple Takvim'e ekle</a><a class="btn for-google" data-google="fenerbahce-basketball.ics" href="fenerbahce-basketball.ics" target="_blank" rel="noopener noreferrer">Google Takvim'e ekle</a></div><p class="alt"><span>Başka bir takvim mi kullanıyorsunuz?</span> <a data-google="fenerbahce-basketball.ics" href="fenerbahce-basketball.ics" target="_blank" rel="noopener noreferrer" aria-label="Google Takvim'e ekle">Google</a> · <a data-feed="fenerbahce-basketball.ics" href="fenerbahce-basketball.ics" aria-label="Apple Takvim'e ekle">Apple</a> · <a data-outlook="fenerbahce-basketball.ics" data-name="Fenerbahçe Basketbol Maçları" href="fenerbahce-basketball.ics" target="_blank" rel="noopener noreferrer" aria-label="Outlook'a ekle">Outlook</a> · <button type="button" class="link" data-copy="fenerbahce-basketball.ics" data-status="copied-basketball">Bağlantıyı kopyala</button> · <a class="dl" href="fenerbahce-basketball.ics" download>.ics indir</a></p><span class="status" id="copied-basketball" role="status" aria-live="polite"></span><code data-url="fenerbahce-basketball.ics">fenerbahce-basketball.ics</code></section>
+<details class="howto" id="nasil">
+<summary>Nasıl abone olunur?</summary>
 <ul class="how muted">
-<li class="for-apple"><strong>iPhone, iPad, Mac:</strong> düğme takvimi Apple Takvim'e doğrudan ekler.</li>
-<li class="for-google"><strong>Android:</strong> Google Takvim uygulaması telefonda URL ile abone olmayı desteklemez; düğme, ekleme onayının yapıldığı Google Takvim web sayfasını açar. Telefonda açılmazsa tarayıcı menüsünden "Masaüstü sitesi"ni seçin ya da sayfayı bilgisayarda açın. Eklenen takvim telefonunuza kendiliğinden gelir.</li>
-<li><strong>Outlook ve diğerleri:</strong> "URL ile takvim ekle" seçeneğine aşağıdaki bağlantıyı yapıştırın.</li>
+<li class="for-apple"><strong>iPhone, iPad, Mac:</strong> "Apple Takvim'e ekle" düğmesi takvimi doğrudan Apple Takvim'e ekler.</li>
+<li class="for-google"><strong>Android:</strong> Düğme Google Takvim'i tarayıcıda açar, "Ekle"ye dokunun. Sayfa açılmazsa tarayıcı menüsünden "Masaüstü sitesi"ni seçin. Maçlar telefonda görünmüyorsa Google Takvim uygulamasında Ayarlar &gt; takvim adı &gt; "Senkronize et"i açın. Google saat değişikliklerini birkaç saat gecikmeyle gösterebilir.</li>
+<li><strong>Outlook:</strong> "Outlook" bağlantısı kişisel Outlook.com hesapları içindir. İş veya okul hesabında outlook.office.com/calendar/0/addfromweb?url=… adresini kullanın ya da kopyaladığınız bağlantıyı Outlook'ta "Takvim ekle" bölümünde web'den abone olma seçeneğine yapıştırın.</li>
+<li><strong>Diğer takvimler:</strong> "Bağlantıyı kopyala" ile adresi alın ve takviminizin "URL ile takvim ekle" seçeneğine yapıştırın.</li>
+<li><strong>Bildirim almak için:</strong> iPhone'da Ayarlar &gt; Takvim &gt; Varsayılan Uyarı Saatleri, Google Takvim'de takvim ayarlarından "Etkinlik bildirimleri"ni ayarlayın.</li>
 <li><strong>.ics indir:</strong> maçları yalnızca bir kez ekler, sonradan güncellenmez.</li>
 </ul>
-<section class="feed" id="all"><h3>Tüm maçlar</h3><p>Fenerbahçe erkek futbol ve basketbol takımlarının maçları</p><div class="actions"><a class="btn for-apple" data-feed="fenerbahce-all.ics" href="fenerbahce-all.ics">Apple Takvim'e abone ol</a><a class="btn for-google" data-google="fenerbahce-all.ics" href="fenerbahce-all.ics" target="_blank" rel="noopener noreferrer">Google Takvim'e abone ol</a><a class="dl" href="fenerbahce-all.ics" download>.ics indir</a></div><code data-url="fenerbahce-all.ics">fenerbahce-all.ics</code></section>
-<section class="feed" id="football"><h3>Futbol</h3><p>Fenerbahçe erkek futbol takımının maçları</p><div class="actions"><a class="btn for-apple" data-feed="fenerbahce-football.ics" href="fenerbahce-football.ics">Apple Takvim'e abone ol</a><a class="btn for-google" data-google="fenerbahce-football.ics" href="fenerbahce-football.ics" target="_blank" rel="noopener noreferrer">Google Takvim'e abone ol</a><a class="dl" href="fenerbahce-football.ics" download>.ics indir</a></div><code data-url="fenerbahce-football.ics">fenerbahce-football.ics</code></section>
-<section class="feed" id="basketball"><h3>Basketbol</h3><p>Fenerbahçe erkek basketbol takımının maçları</p><div class="actions"><a class="btn for-apple" data-feed="fenerbahce-basketball.ics" href="fenerbahce-basketball.ics">Apple Takvim'e abone ol</a><a class="btn for-google" data-google="fenerbahce-basketball.ics" href="fenerbahce-basketball.ics" target="_blank" rel="noopener noreferrer">Google Takvim'e abone ol</a><a class="dl" href="fenerbahce-basketball.ics" download>.ics indir</a></div><code data-url="fenerbahce-basketball.ics">fenerbahce-basketball.ics</code></section>
+</details>
 <h2>Sıradaki maçlar</h2>
+<p class="muted">Saatler Türkiye saatidir (TSİ).</p>
 <ul class="matches">
-<li><div class="when">Cumartesi 12.12.2026 · 13:00</div><div class="teams">Pizzabulls Bordo Bandırma - Fenerbahçe</div><div class="meta">Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 11. Hafta · Bandırma 17 Eylül Üniversitesi Spor Salonu, Balıkesir</div></li>
-<li><div class="when">Pazar 13.12.2026 · 19:00</div><div class="teams">Fenerbahçe - Trabzonspor</div><div class="meta">Futbol · Trendyol Süper Lig · 15. Hafta · Chobanı Stadyumu Fb Şükrü Saracoğlu Spor Kompleksi</div></li>
-<li><div class="when">Salı 15.12.2026 · 22:15</div><div class="teams">Fenerbahçe - Hapoel TLV</div><div class="meta">Basketbol · EuroLeague · 17. Hafta · Bmw Park</div></li>
-<li><div class="when">Perşembe 17.12.2026 · 22:00</div><div class="teams">Fenerbahçe - Maccabi</div><div class="meta">Basketbol · EuroLeague · 18. Hafta · Bmw Park</div></li>
-<li><div class="when">Cuma 18.12.2026 · 20:00</div><div class="teams">Kasımpaşa - Fenerbahçe</div><div class="meta">Futbol · Trendyol Süper Lig · 16. Hafta · Recep Tayyip Erdoğan Stadyumu</div></li>
-<li><div class="when">Pazar 20.12.2026 · 15:30</div><div class="teams">Fenerbahçe - Türk Telekom</div><div class="meta">Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 12. Hafta · Ülker Spor ve Etkinlik Salonu, İstanbul</div></li>
-<li><div class="when">Salı 22.12.2026 · 20:00</div><div class="teams">Beşiktaş - Fenerbahçe</div><div class="meta">Basketbol · EuroLeague · 19. Hafta · Turkcell Basketball Development Center</div></li>
-<li><div class="when">Salı 22.12.2026 · 20:30</div><div class="teams">Fenerbahçe - Erzincan Futbol Yatırımları</div><div class="meta">Futbol · Ziraat Türkiye Kupası · 5. Tur · Chobanı Stadyumu Fb Şükrü Saracoğlu Spor Kompleksi</div></li>
-<li><div class="when">Cumartesi 26.12.2026 · 13:00</div><div class="teams">Yukatel Denizli Basket - Fenerbahçe</div><div class="meta">Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 13. Hafta · Pamukkale Üniversitesi Spor Salonu, Denizli</div></li>
-<li><div class="when">Salı 29.12.2026 · 20:45</div><div class="teams">Fenerbahçe - Panathinaikos</div><div class="meta">Basketbol · EuroLeague · 20. Hafta · Ulker Sports And Event Hall</div></li>
+<li><div class="when">12 Aralık Cumartesi · 13:00</div><div class="teams"><span aria-hidden="true">🏀</span> Pizzabulls Bordo Bandırma - Fenerbahçe</div><div class="meta">Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 11. Hafta · Bandırma 17 Eylül Üniversitesi Spor Salonu, Balıkesir</div></li>
+<li><div class="when">13 Aralık Pazar · 19:00</div><div class="teams"><span aria-hidden="true">⚽</span> Fenerbahçe - Trabzonspor</div><div class="meta">Futbol · Trendyol Süper Lig · 15. Hafta · Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu, İstanbul</div></li>
+<li><div class="when">15 Aralık Salı · 22:15</div><div class="teams"><span aria-hidden="true">🏀</span> Fenerbahçe - Hapoel Tel Aviv</div><div class="meta">Basketbol · EuroLeague · 17. Hafta · BMW Park, Münih</div></li>
+<li><div class="when">17 Aralık Perşembe · 22:00</div><div class="teams"><span aria-hidden="true">🏀</span> Fenerbahçe - Maccabi Tel Aviv</div><div class="meta">Basketbol · EuroLeague · 18. Hafta · BMW Park, Münih</div></li>
+<li><div class="when">18 Aralık Cuma · 20:00</div><div class="teams"><span aria-hidden="true">⚽</span> Kasımpaşa - Fenerbahçe</div><div class="meta">Futbol · Trendyol Süper Lig · 16. Hafta · Recep Tayyip Erdoğan Stadyumu, İstanbul</div></li>
+<li><div class="when">20 Aralık Pazar · 15:30</div><div class="teams"><span aria-hidden="true">🏀</span> Fenerbahçe - Türk Telekom</div><div class="meta">Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 12. Hafta · Ülker Spor ve Etkinlik Salonu, İstanbul</div></li>
+<li><div class="when">22 Aralık Salı · 20:00</div><div class="teams"><span aria-hidden="true">🏀</span> Beşiktaş - Fenerbahçe</div><div class="meta">Basketbol · EuroLeague · 19. Hafta · Turkcell Basketbol Gelişim Merkezi, İstanbul</div></li>
+<li><div class="when">22 Aralık Salı · 20:30</div><div class="teams"><span aria-hidden="true">⚽</span> Fenerbahçe - Erzincanspor</div><div class="meta">Futbol · Ziraat Türkiye Kupası · 5. Tur · Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu, İstanbul</div></li>
+<li><div class="when">26 Aralık Cumartesi · 13:00</div><div class="teams"><span aria-hidden="true">🏀</span> Yukatel Denizli Basket - Fenerbahçe</div><div class="meta">Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 13. Hafta · Pamukkale Üniversitesi Spor Salonu, Denizli</div></li>
+<li><div class="when">29 Aralık Salı · 20:45</div><div class="teams"><span aria-hidden="true">🏀</span> Fenerbahçe - Panathinaikos</div><div class="meta">Basketbol · EuroLeague · 20. Hafta · Ülker Spor ve Etkinlik Salonu, İstanbul</div></li>
 </ul>
-<p class="muted">Saati henüz açıklanmamış maçlar, yanlış bir gece yarısı saati yazılmasın diye tüm gün etkinliği olarak gösterilir; saat kesinleşince aynı etkinlik güncellenir.</p>
-<h2 id="bagis">Projeyi destekle</h2>
+<p class="muted">Saati henüz açıklanmayan maçlar takviminizde "tüm gün" olarak görünür; saat belli olunca kendiliğinden güncellenir.</p>
+</main>
+<footer>
+<p class="muted">Son kontrol: <span id="checked">yükleniyor…</span></p>
+<p class="muted">Kaynaklar: TFF, UEFA, EuroLeague Basketball ve TBF. <a id="repo" rel="noopener noreferrer" hidden>Kaynak kod (GitHub)</a><span id="stats"> · GitHub'da <strong>1</strong> yıldız</span></p>
+<p class="muted" id="unofficial">Bu site bağımsız bir taraftar projesidir; Fenerbahçe, TFF, UEFA, EuroLeague ve TBF ile resmî bir bağlantısı yoktur.</p>
+<p class="muted" id="maintainer">Projeyi <a href="https://github.com/trkenankement" rel="noopener noreferrer">trkenankement</a> gönüllü olarak yürütüyor.</p>
+<details class="donate" id="bagis">
+<summary>Projeyi destekle</summary>
 <p class="muted">Takvim ücretsizdir ve öyle kalacak. Beğendiyseniz isteğe bağlı olarak USDT (Tether) ile destek olabilirsiniz; herhangi bir borsa ya da cüzdandan gönderebilirsiniz.</p>
 <section class="feed">
 <div class="donate-row">
@@ -83,21 +121,19 @@ button.btn{border:0;font:inherit;font-weight:600;cursor:pointer;margin-top:.7rem
 <p><strong>Coin:</strong> USDT (Tether)<br><strong>Ağ:</strong> BNB Smart Chain (BSC / BEP-20)</p>
 <code id="usdt-address">0x315f79cb95f784c18387c3009798d1a617dac8b2</code>
 <button type="button" class="btn" id="copy-address">Adresi kopyala</button>
+<span class="status" id="copy-address-status" role="status" aria-live="polite"></span>
 </div>
 </div>
 <p class="note">⚠ Yalnızca USDT'yi ve yalnızca <strong>BSC (BEP-20)</strong> ağı üzerinden gönderin. Başka bir ağdan ya da başka bir coin ile gönderilen tutarlar geri alınamaz.</p>
 </section>
-<p class="muted">Son kontrol: <span id="checked">yükleniyor…</span></p>
-<p class="muted">Kaynaklar: TFF, UEFA, EuroLeague Basketball ve TBF. <a id="repo" rel="noopener noreferrer" hidden>Kaynak kod (GitHub)</a></p>
-</main>
+</details>
+</footer>
 <script>
 const ua = navigator.userAgent;
 const platform = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'apple'
   : /Android/.test(ua) ? 'android' : 'other';
 document.documentElement.dataset.platform = platform;
-if (platform !== 'other') {
-  for (const a of document.querySelectorAll('[data-feed], [data-google]')) a.textContent = 'Takvime abone ol';
-}
+if (platform === 'android') document.getElementById('nasil').open = true; // Android'de ek adımlar gerekir
 for (const a of document.querySelectorAll('[data-feed]')) {
   const url = new URL(a.dataset.feed, location.href);
   a.href = 'webcal://' + url.host + url.pathname;
@@ -106,6 +142,11 @@ for (const a of document.querySelectorAll('[data-google]')) {
   const url = new URL(a.dataset.google, location.href);
   a.href = 'https://calendar.google.com/calendar/r?cid=webcal://' + url.host + url.pathname;
 }
+for (const a of document.querySelectorAll('[data-outlook]')) {
+  const url = new URL(a.dataset.outlook, location.href);
+  a.href = 'https://outlook.live.com/calendar/0/addfromweb?url=' + encodeURIComponent(url.href) +
+    '&name=' + encodeURIComponent(a.dataset.name);
+}
 for (const c of document.querySelectorAll('[data-url]')) {
   c.textContent = new URL(c.dataset.url, location.href).href;
 }
@@ -113,11 +154,12 @@ const checked = document.getElementById('checked');
 fetch('last_check.txt', { cache: 'no-store' })
   .then(r => (r.ok ? r.text() : Promise.reject(new Error(r.status))))
   .then(text => {
-    checked.textContent = text.trim();
-    const m = /^(\d{2})\.(\d{2})\.(\d{4}) (\d{2}):(\d{2})/.exec(text.trim());
-    if (!m) return;
-    const when = Date.UTC(+m[3], +m[2] - 1, +m[1], +m[4] - 3, +m[5]); // TSİ = UTC+3
-    const hours = (Date.now() - when) / 36e5;
+    const when = new Date(text.trim()); // ISO 8601, saat farkı dosyada yazılı
+    if (Number.isNaN(when.getTime())) { checked.textContent = text.trim(); return; }
+    checked.textContent = when.toLocaleString('tr-TR', {
+      timeZone: 'Europe/Istanbul', day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit',
+    }) + ' (TS\u0130)';
+    const hours = (Date.now() - when.getTime()) / 36e5;
     if (hours > 36) {
       const warn = document.getElementById('stale');
       warn.textContent = '\u26a0 Son kontrol ' + Math.floor(hours / 24) + ' g\u00fcn \u00f6nce yap\u0131ld\u0131; ' +
@@ -126,15 +168,25 @@ fetch('last_check.txt', { cache: 'no-store' })
     }
   })
   .catch(() => { checked.textContent = 'bilinmiyor'; });
+const donate = document.getElementById('bagis');
+const openDonate = () => { if (location.hash === '#bagis') donate.open = true; };
+openDonate();
+window.addEventListener('hashchange', openDonate);
+// The result of a copy is announced in the aria-live element next to the button.
+const copyText = (text, status, failure) => {
+  status.textContent = '';
+  return Promise.resolve()
+    .then(() => navigator.clipboard.writeText(text))
+    .then(() => { status.textContent = 'Kopyaland\u0131'; }, () => { status.textContent = failure; });
+};
+for (const b of document.querySelectorAll('[data-copy]')) {
+  b.addEventListener('click', () => copyText(new URL(b.dataset.copy, location.href).href,
+    document.getElementById(b.dataset.status), 'Kopyalanamad\u0131; ba\u011flant\u0131y\u0131 a\u015fa\u011f\u0131dan se\u00e7ip kopyalay\u0131n'));
+}
 const copyButton = document.getElementById('copy-address');
 if (copyButton) {
-  copyButton.addEventListener('click', () => {
-    const address = document.getElementById('usdt-address').textContent.trim();
-    navigator.clipboard.writeText(address).then(
-      () => { copyButton.textContent = 'Kopyaland\u0131'; },
-      () => { copyButton.textContent = 'Kopyalanamad\u0131; adresi se\u00e7ip kopyalay\u0131n'; }
-    );
-  });
+  copyButton.addEventListener('click', () => copyText(document.getElementById('usdt-address').textContent.trim(),
+    document.getElementById('copy-address-status'), 'Kopyalanamad\u0131; adresi se\u00e7ip kopyalay\u0131n'));
 }
 if (location.hostname.endsWith('.github.io')) {
   const owner = location.hostname.split('.')[0];
