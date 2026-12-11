@@ -672,15 +672,17 @@ DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 6. Hafta\nSon
 END:VEVENT
 BEGIN:VEVENT
 UID:5fdac3e8bb9a9fc17a4e6f98@fenerbahce-calendar
-DTSTAMP:20261109T005507Z
+DTSTAMP:20261211T105611Z
+LAST-MODIFIED:20261211T105611Z
+SEQUENCE:1
 SUMMARY:Fenerbahçe - Anadolu Efes
 CATEGORIES:Fenerbahçe,Basketbol,EuroLeague
 DTSTART:20261210T174500Z
 DTEND:20261210T194500Z
 STATUS:CONFIRMED
 LOCATION:Ulker Sports And Event Hall
-DESCRIPTION:Basketbol · EuroLeague · 16. Hafta\nKaynak: EuroLeague Basket
- ball
+DESCRIPTION:Basketbol · EuroLeague · 16. Hafta\nSonuç: 86-79\nKaynak: Eu
+ roLeague Basketball
 END:VEVENT
 BEGIN:VEVENT
 UID:2259dfa8d0f601a3db908d7b@fenerbahce-calendar
