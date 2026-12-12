@@ -765,9 +765,9 @@ DESCRIPTION:Basketbol · EuroLeague · 16. Hafta\nSonuç: 86-79\nKaynak: Eu
 END:VEVENT
 BEGIN:VEVENT
 UID:2259dfa8d0f601a3db908d7b@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261212T204927Z
+LAST-MODIFIED:20261212T204927Z
+SEQUENCE:2
 SUMMARY:🏀 Pizzabulls Bordo Bandırma - Fenerbahçe
 CATEGORIES:Fenerbahçe,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
 DTSTART:20261212T100000Z
@@ -775,7 +775,8 @@ DTEND:20261212T120000Z
 STATUS:CONFIRMED
 LOCATION:Bandırma 17 Eylül Üniversitesi Spor Salonu\, Balıkesir
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 11. Haft
- a\nYayın: beINSports\nKaynak: TBF (Türkiye Basketbol Federasyonu)
+ a\nSonuç: 91-101\nYayın: beINSports\nKaynak: TBF (Türkiye Basketbol Fed
+ erasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:11895fb718cf80e2fd0e8550@fenerbahce-calendar
