@@ -409,15 +409,15 @@ DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 3. Hafta\nSon
 END:VEVENT
 BEGIN:VEVENT
 UID:13f909add37c1749cbf78fa4@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:🏀 Olympiacos - Fenerbahçe
 CATEGORIES:Fenerbahçe,Basketbol,EuroLeague
 DTSTART:20261023T181500Z
 DTEND:20261023T201500Z
 STATUS:CONFIRMED
-LOCATION:Sunel Arena
+LOCATION:Sunel Arena\, Atina
 DESCRIPTION:Basketbol · EuroLeague · 7. Hafta\nSonuç: 61-64\nKaynak: Eur
  oLeague Basketball
 END:VEVENT
@@ -978,9 +978,9 @@ DESCRIPTION:Basketbol · EuroLeague · 23. Hafta\nKaynak: EuroLeague Basket
 END:VEVENT
 BEGIN:VEVENT
 UID:7244e8ff6aa233b2d8047549@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:🏀 Fenerbahçe - Bahçeşehir Koleji
 CATEGORIES:Fenerbahçe,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
 DTSTART;VALUE=DATE:20270116
@@ -989,9 +989,9 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 16. Haft
- a\nMaç saati henüz açıklanmadı\; takvimde tüm gün etkinliği olarak
-  görünür. Saat kesinleşince etkinlik otomatik güncellenir.\nKaynak: T
- BF (Türkiye Basketbol Federasyonu)
+ a\nMaç günü ve saati henüz kesinleşmedi\; takvimde tahmini bir günde
+  tüm gün etkinliği olarak görünür. Kesinleşince etkinlik otomatik g
+ üncellenir.\nKaynak: TBF (Türkiye Basketbol Federasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:80273bade791c6f4c4df3005@fenerbahce-calendar
@@ -1038,9 +1038,9 @@ DESCRIPTION:Basketbol · EuroLeague · 24. Hafta\nKaynak: EuroLeague Basket
 END:VEVENT
 BEGIN:VEVENT
 UID:940529104b6ca519d6e21e6f@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:🏀 Biotekno Körfez Basket - Fenerbahçe
 CATEGORIES:Fenerbahçe,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
 DTSTART;VALUE=DATE:20270123
@@ -1049,9 +1049,9 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Şehit Polis Recep Topaloğlu Spor Salonu\, Kocaeli
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 17. Haft
- a\nMaç saati henüz açıklanmadı\; takvimde tüm gün etkinliği olarak
-  görünür. Saat kesinleşince etkinlik otomatik güncellenir.\nKaynak: T
- BF (Türkiye Basketbol Federasyonu)
+ a\nMaç günü ve saati henüz kesinleşmedi\; takvimde tahmini bir günde
+  tüm gün etkinliği olarak görünür. Kesinleşince etkinlik otomatik g
+ üncellenir.\nKaynak: TBF (Türkiye Basketbol Federasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:468f36efe3a1618efebfcb82@fenerbahce-calendar
@@ -1098,9 +1098,9 @@ DESCRIPTION:Basketbol · EuroLeague · 25. Hafta\nKaynak: EuroLeague Basket
 END:VEVENT
 BEGIN:VEVENT
 UID:0db6c147cf8a387e28f55d72@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:🏀 Fenerbahçe - Glint Çayırova Belediyesi
 CATEGORIES:Fenerbahçe,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
 DTSTART;VALUE=DATE:20270130
@@ -1109,9 +1109,9 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 18. Haft
- a\nMaç saati henüz açıklanmadı\; takvimde tüm gün etkinliği olarak
-  görünür. Saat kesinleşince etkinlik otomatik güncellenir.\nKaynak: T
- BF (Türkiye Basketbol Federasyonu)
+ a\nMaç günü ve saati henüz kesinleşmedi\; takvimde tahmini bir günde
+  tüm gün etkinliği olarak görünür. Kesinleşince etkinlik otomatik g
+ üncellenir.\nKaynak: TBF (Türkiye Basketbol Federasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:085007d54630cd484bc8c33d@fenerbahce-calendar
@@ -1158,9 +1158,9 @@ DESCRIPTION:Basketbol · EuroLeague · 27. Hafta\nKaynak: EuroLeague Basket
 END:VEVENT
 BEGIN:VEVENT
 UID:a59490412870518da437c828@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:🏀 Aliağa Petkim Spor - Fenerbahçe
 CATEGORIES:Fenerbahçe,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
 DTSTART;VALUE=DATE:20270206
@@ -1169,15 +1169,15 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Enka Spor Salonu\, İzmir
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 19. Haft
- a\nMaç saati henüz açıklanmadı\; takvimde tüm gün etkinliği olarak
-  görünür. Saat kesinleşince etkinlik otomatik güncellenir.\nKaynak: T
- BF (Türkiye Basketbol Federasyonu)
+ a\nMaç günü ve saati henüz kesinleşmedi\; takvimde tahmini bir günde
+  tüm gün etkinliği olarak görünür. Kesinleşince etkinlik otomatik g
+ üncellenir.\nKaynak: TBF (Türkiye Basketbol Federasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:e3826982a0677bf8bd15248d@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:⚽ Fenerbahçe - Samsunspor
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270207
@@ -1185,10 +1185,11 @@ DTEND;VALUE=DATE:20270208
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 20. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=317963
+DESCRIPTION:Futbol · Trendyol Süper Lig · 20. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=317963
 END:VEVENT
 BEGIN:VEVENT
 UID:49be78ad108cae55f8d96b81@fenerbahce-calendar
@@ -1206,9 +1207,9 @@ DESCRIPTION:Basketbol · EuroLeague · 28. Hafta\nKaynak: EuroLeague Basket
 END:VEVENT
 BEGIN:VEVENT
 UID:83e503fc4efb0d7334697b5d@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:🏀 Fenerbahçe - Karşıyaka
 CATEGORIES:Fenerbahçe,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
 DTSTART;VALUE=DATE:20270213
@@ -1217,15 +1218,15 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 20. Haft
- a\nMaç saati henüz açıklanmadı\; takvimde tüm gün etkinliği olarak
-  görünür. Saat kesinleşince etkinlik otomatik güncellenir.\nKaynak: T
- BF (Türkiye Basketbol Federasyonu)
+ a\nMaç günü ve saati henüz kesinleşmedi\; takvimde tahmini bir günde
+  tüm gün etkinliği olarak görünür. Kesinleşince etkinlik otomatik g
+ üncellenir.\nKaynak: TBF (Türkiye Basketbol Federasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:179bfdd3d24fda81a56e00f6@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:⚽ Beşiktaş - Fenerbahçe
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270214
@@ -1233,16 +1234,17 @@ DTEND;VALUE=DATE:20270215
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Beşiktaş Park\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 21. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=317970
+DESCRIPTION:Futbol · Trendyol Süper Lig · 21. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=317970
 END:VEVENT
 BEGIN:VEVENT
 UID:19f2990a5229d066f79726b5@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:⚽ Fenerbahçe - Gaziantep FK
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270221
@@ -1250,26 +1252,28 @@ DTEND;VALUE=DATE:20270222
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 22. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=317973
+DESCRIPTION:Futbol · Trendyol Süper Lig · 22. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=317973
 END:VEVENT
 BEGIN:VEVENT
 UID:1acc11c7ae98c61394936b99@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:⚽ Eyüpspor - Fenerbahçe
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-DESCRIPTION:Futbol · Trendyol Süper Lig · 23. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=317988
+DESCRIPTION:Futbol · Trendyol Süper Lig · 23. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=317988
 END:VEVENT
 BEGIN:VEVENT
 UID:a9c62d39369efd18cf91fa2a@fenerbahce-calendar
@@ -1287,9 +1291,9 @@ DESCRIPTION:Basketbol · EuroLeague · 29. Hafta\nKaynak: EuroLeague Basket
 END:VEVENT
 BEGIN:VEVENT
 UID:7e98470f6b67cc36dea53e29@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:🏀 Tofaş - Fenerbahçe
 CATEGORIES:Fenerbahçe,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
 DTSTART;VALUE=DATE:20270306
@@ -1298,15 +1302,15 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Tofaş Spor Salonu\, Bursa
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 21. Haft
- a\nMaç saati henüz açıklanmadı\; takvimde tüm gün etkinliği olarak
-  görünür. Saat kesinleşince etkinlik otomatik güncellenir.\nKaynak: T
- BF (Türkiye Basketbol Federasyonu)
+ a\nMaç günü ve saati henüz kesinleşmedi\; takvimde tahmini bir günde
+  tüm gün etkinliği olarak görünür. Kesinleşince etkinlik otomatik g
+ üncellenir.\nKaynak: TBF (Türkiye Basketbol Federasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:95d3c27131911cb3a887dcf5@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:⚽ Fenerbahçe - Çaykur Rizespor
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270307
@@ -1314,22 +1318,23 @@ DTEND;VALUE=DATE:20270308
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 24. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=317994
+DESCRIPTION:Futbol · Trendyol Süper Lig · 24. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=317994
 END:VEVENT
 BEGIN:VEVENT
 UID:f6dd12f89597fb512588cb7c@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:🏀 Virtus Bologna - Fenerbahçe
 CATEGORIES:Fenerbahçe,Basketbol,EuroLeague
 DTSTART:20270309T193000Z
 DTEND:20270309T213000Z
 STATUS:CONFIRMED
-LOCATION:Unipol Hall
+LOCATION:Unipol Hall\, Bologna
 DESCRIPTION:Basketbol · EuroLeague · 30. Hafta\nKaynak: EuroLeague Basket
  ball
 END:VEVENT
@@ -1349,9 +1354,9 @@ DESCRIPTION:Basketbol · EuroLeague · 31. Hafta\nKaynak: EuroLeague Basket
 END:VEVENT
 BEGIN:VEVENT
 UID:13b802b5838651bf1fb53553@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:🏀 Fenerbahçe - Bursaspor Basketbol
 CATEGORIES:Fenerbahçe,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
 DTSTART;VALUE=DATE:20270313
@@ -1360,15 +1365,15 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 22. Haft
- a\nMaç saati henüz açıklanmadı\; takvimde tüm gün etkinliği olarak
-  görünür. Saat kesinleşince etkinlik otomatik güncellenir.\nKaynak: T
- BF (Türkiye Basketbol Federasyonu)
+ a\nMaç günü ve saati henüz kesinleşmedi\; takvimde tahmini bir günde
+  tüm gün etkinliği olarak görünür. Kesinleşince etkinlik otomatik g
+ üncellenir.\nKaynak: TBF (Türkiye Basketbol Federasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:9343b21fdcb8ab304d897bfc@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:2
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:3
 SUMMARY:⚽ Corendon Alanyaspor - Fenerbahçe
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270314
@@ -1376,10 +1381,11 @@ DTEND;VALUE=DATE:20270315
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Alanya Rgüzel Stadyumu\, Antalya
-DESCRIPTION:Futbol · Trendyol Süper Lig · 25. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=318006
+DESCRIPTION:Futbol · Trendyol Süper Lig · 25. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=318006
 END:VEVENT
 BEGIN:VEVENT
 UID:dc0dfd84bd183e607a41a2e5@fenerbahce-calendar
@@ -1397,9 +1403,9 @@ DESCRIPTION:Basketbol · EuroLeague · 32. Hafta\nKaynak: EuroLeague Basket
 END:VEVENT
 BEGIN:VEVENT
 UID:2717b7bf358b5ccb72bcd11c@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:🏀 Anadolu Efes - Fenerbahçe
 CATEGORIES:Fenerbahçe,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
 DTSTART;VALUE=DATE:20270320
@@ -1408,15 +1414,15 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Turkcell Basketbol Gelişim Merkezi\, İstanbul
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 23. Haft
- a\nMaç saati henüz açıklanmadı\; takvimde tüm gün etkinliği olarak
-  görünür. Saat kesinleşince etkinlik otomatik güncellenir.\nKaynak: T
- BF (Türkiye Basketbol Federasyonu)
+ a\nMaç günü ve saati henüz kesinleşmedi\; takvimde tahmini bir günde
+  tüm gün etkinliği olarak görünür. Kesinleşince etkinlik otomatik g
+ üncellenir.\nKaynak: TBF (Türkiye Basketbol Federasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:ce060871d9eb8be07a8fec6d@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:⚽ Fenerbahçe - Galatasaray
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270321
@@ -1424,10 +1430,11 @@ DTEND;VALUE=DATE:20270322
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 26. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=318015
+DESCRIPTION:Futbol · Trendyol Süper Lig · 26. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=318015
 END:VEVENT
 BEGIN:VEVENT
 UID:43ca8a64db526db5716aa377@fenerbahce-calendar
@@ -1459,9 +1466,9 @@ DESCRIPTION:Basketbol · EuroLeague · 34. Hafta\nKaynak: EuroLeague Basket
 END:VEVENT
 BEGIN:VEVENT
 UID:1581f3128bd471c324163cbf@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:2
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:3
 SUMMARY:🏀 Fenerbahçe - Beşiktaş
 CATEGORIES:Fenerbahçe,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
 DTSTART;VALUE=DATE:20270327
@@ -1470,9 +1477,9 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 24. Haft
- a\nMaç saati henüz açıklanmadı\; takvimde tüm gün etkinliği olarak
-  görünür. Saat kesinleşince etkinlik otomatik güncellenir.\nKaynak: T
- BF (Türkiye Basketbol Federasyonu)
+ a\nMaç günü ve saati henüz kesinleşmedi\; takvimde tahmini bir günde
+  tüm gün etkinliği olarak görünür. Kesinleşince etkinlik otomatik g
+ üncellenir.\nKaynak: TBF (Türkiye Basketbol Federasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:9919f09a92f38f7d1632a604@fenerbahce-calendar
@@ -1490,9 +1497,9 @@ DESCRIPTION:Basketbol · EuroLeague · 35. Hafta\nKaynak: EuroLeague Basket
 END:VEVENT
 BEGIN:VEVENT
 UID:07d1fad50384252cc8427280@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:🏀 Trabzonspor - Fenerbahçe
 CATEGORIES:Fenerbahçe,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
 DTSTART;VALUE=DATE:20270403
@@ -1501,26 +1508,28 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Hayri Gür Spor Salonu\, Trabzon
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 25. Haft
- a\nMaç saati henüz açıklanmadı\; takvimde tüm gün etkinliği olarak
-  görünür. Saat kesinleşince etkinlik otomatik güncellenir.\nKaynak: T
- BF (Türkiye Basketbol Federasyonu)
+ a\nMaç günü ve saati henüz kesinleşmedi\; takvimde tahmini bir günde
+  tüm gün etkinliği olarak görünür. Kesinleşince etkinlik otomatik g
+ üncellenir.\nKaynak: TBF (Türkiye Basketbol Federasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:7eff59c77e6a58534f79266c@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:⚽ Göztepe - Fenerbahçe
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-LOCATION:Isonem Park Gürsel Aksel Spor ve Sağlıklı Yaşam M.
-DESCRIPTION:Futbol · Trendyol Süper Lig · 27. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=318024
+LOCATION:Isonem Park Gürsel Aksel Spor ve Sağlıklı Yaşam Merkezi\, İz
+ mir
+DESCRIPTION:Futbol · Trendyol Süper Lig · 27. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=318024
 END:VEVENT
 BEGIN:VEVENT
 UID:9c58af6c61e2ebd46684a7eb@fenerbahce-calendar
@@ -1552,9 +1561,9 @@ DESCRIPTION:Basketbol · EuroLeague · 37. Hafta\nKaynak: EuroLeague Basket
 END:VEVENT
 BEGIN:VEVENT
 UID:2a0e24895d2e6ec93ce3d5a4@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:🏀 Fenerbahçe - Pizzabulls Bordo Bandırma
 CATEGORIES:Fenerbahçe,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
 DTSTART;VALUE=DATE:20270410
@@ -1563,15 +1572,15 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 26. Haft
- a\nMaç saati henüz açıklanmadı\; takvimde tüm gün etkinliği olarak
-  görünür. Saat kesinleşince etkinlik otomatik güncellenir.\nKaynak: T
- BF (Türkiye Basketbol Federasyonu)
+ a\nMaç günü ve saati henüz kesinleşmedi\; takvimde tahmini bir günde
+  tüm gün etkinliği olarak görünür. Kesinleşince etkinlik otomatik g
+ üncellenir.\nKaynak: TBF (Türkiye Basketbol Federasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:b30c7da67dccf96c4ef67eb6@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:⚽ Fenerbahçe - Arca Çorum FK
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270411
@@ -1579,10 +1588,11 @@ DTEND;VALUE=DATE:20270412
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 28. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=318032
+DESCRIPTION:Futbol · Trendyol Süper Lig · 28. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=318032
 END:VEVENT
 BEGIN:VEVENT
 UID:5a85e6e085dd347490bb96ad@fenerbahce-calendar
@@ -1600,9 +1610,9 @@ DESCRIPTION:Basketbol · EuroLeague · 38. Hafta\nKaynak: EuroLeague Basket
 END:VEVENT
 BEGIN:VEVENT
 UID:e0a0db2ba1a67a60ba3433dc@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:🏀 Türk Telekom - Fenerbahçe
 CATEGORIES:Fenerbahçe,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
 DTSTART;VALUE=DATE:20270417
@@ -1611,15 +1621,15 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Ankara Spor Salonu\, Ankara
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 27. Haft
- a\nMaç saati henüz açıklanmadı\; takvimde tüm gün etkinliği olarak
-  görünür. Saat kesinleşince etkinlik otomatik güncellenir.\nKaynak: T
- BF (Türkiye Basketbol Federasyonu)
+ a\nMaç günü ve saati henüz kesinleşmedi\; takvimde tahmini bir günde
+  tüm gün etkinliği olarak görünür. Kesinleşince etkinlik otomatik g
+ üncellenir.\nKaynak: TBF (Türkiye Basketbol Federasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:e5b90cc9ac8fc05397d9cde0@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:⚽ Fenerbahçe - Kocaelispor
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270418
@@ -1627,16 +1637,17 @@ DTEND;VALUE=DATE:20270419
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 29. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=318043
+DESCRIPTION:Futbol · Trendyol Süper Lig · 29. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=318043
 END:VEVENT
 BEGIN:VEVENT
 UID:746acc3dbf7bdf4c42ab3a23@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:🏀 Fenerbahçe - Yukatel Denizli Basket
 CATEGORIES:Fenerbahçe,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
 DTSTART;VALUE=DATE:20270424
@@ -1645,32 +1656,33 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 28. Haft
- a\nMaç saati henüz açıklanmadı\; takvimde tüm gün etkinliği olarak
-  görünür. Saat kesinleşince etkinlik otomatik güncellenir.\nKaynak: T
- BF (Türkiye Basketbol Federasyonu)
+ a\nMaç günü ve saati henüz kesinleşmedi\; takvimde tahmini bir günde
+  tüm gün etkinliği olarak görünür. Kesinleşince etkinlik otomatik g
+ üncellenir.\nKaynak: TBF (Türkiye Basketbol Federasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:c75b87b2a8f9efda3ff170fa@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:⚽ Erzurumspor FK - Fenerbahçe
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-LOCATION:Erzurum Kazım Karabekir
-DESCRIPTION:Futbol · Trendyol Süper Lig · 30. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=318051
+LOCATION:Kazım Karabekir Stadyumu\, Erzurum
+DESCRIPTION:Futbol · Trendyol Süper Lig · 30. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=318051
 END:VEVENT
 BEGIN:VEVENT
 UID:b661268e0ddcb1491a0337ed@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:🏀 Galatasaray - Fenerbahçe
 CATEGORIES:Fenerbahçe,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
 DTSTART;VALUE=DATE:20270501
@@ -1679,15 +1691,15 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Sinan Erdem Spor Salonu\, İstanbul
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 29. Haft
- a\nMaç saati henüz açıklanmadı\; takvimde tüm gün etkinliği olarak
-  görünür. Saat kesinleşince etkinlik otomatik güncellenir.\nKaynak: T
- BF (Türkiye Basketbol Federasyonu)
+ a\nMaç günü ve saati henüz kesinleşmedi\; takvimde tahmini bir günde
+  tüm gün etkinliği olarak görünür. Kesinleşince etkinlik otomatik g
+ üncellenir.\nKaynak: TBF (Türkiye Basketbol Federasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:20c54dbf3df99f1adb1f78fb@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:⚽ Fenerbahçe - İstanbul Başakşehir FK
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270502
@@ -1695,16 +1707,17 @@ DTEND;VALUE=DATE:20270503
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 31. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=318056
+DESCRIPTION:Futbol · Trendyol Süper Lig · 31. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=318056
 END:VEVENT
 BEGIN:VEVENT
 UID:82fc1fd4a8d7b925d88886de@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:🏀 Fenerbahçe - Esenler Erokspor
 CATEGORIES:Fenerbahçe,Basketbol,Türkiye Sigorta Basketbol Süper Ligi
 DTSTART;VALUE=DATE:20270508
@@ -1713,15 +1726,15 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
 DESCRIPTION:Basketbol · Türkiye Sigorta Basketbol Süper Ligi · 30. Haft
- a\nMaç saati henüz açıklanmadı\; takvimde tüm gün etkinliği olarak
-  görünür. Saat kesinleşince etkinlik otomatik güncellenir.\nKaynak: T
- BF (Türkiye Basketbol Federasyonu)
+ a\nMaç günü ve saati henüz kesinleşmedi\; takvimde tahmini bir günde
+  tüm gün etkinliği olarak görünür. Kesinleşince etkinlik otomatik g
+ üncellenir.\nKaynak: TBF (Türkiye Basketbol Federasyonu)
 END:VEVENT
 BEGIN:VEVENT
 UID:9b74d32bba32c94810a0ac4c@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:⚽ Trabzonspor - Fenerbahçe
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270509
@@ -1729,16 +1742,17 @@ DTEND;VALUE=DATE:20270510
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Papara Park\, Trabzon
-DESCRIPTION:Futbol · Trendyol Süper Lig · 32. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=318069
+DESCRIPTION:Futbol · Trendyol Süper Lig · 32. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=318069
 END:VEVENT
 BEGIN:VEVENT
 UID:35ece1c398cba849f2414d79@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:⚽ Fenerbahçe - Kasımpaşa
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270516
@@ -1746,26 +1760,28 @@ DTEND;VALUE=DATE:20270517
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu\, İstanbul
-DESCRIPTION:Futbol · Trendyol Süper Lig · 33. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=318073
+DESCRIPTION:Futbol · Trendyol Süper Lig · 33. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=318073
 END:VEVENT
 BEGIN:VEVENT
 UID:f82c14b34d7fb15ae82f86cc@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261214T080213Z
+LAST-MODIFIED:20261214T080213Z
+SEQUENCE:2
 SUMMARY:⚽ Amedspor - Fenerbahçe
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-LOCATION:Diyarbakır Stadyumu
-DESCRIPTION:Futbol · Trendyol Süper Lig · 34. Hafta\nMaç saati henüz a
- çıklanmadı\; takvimde tüm gün etkinliği olarak görünür. Saat kesi
- nleşince etkinlik otomatik güncellenir.\nKaynak: TFF (Türkiye Futbol Fe
- derasyonu) — https://www.tff.org/Default.aspx?pageId=29&macId=318087
+LOCATION:Diyarbakır Stadyumu\, Diyarbakır
+DESCRIPTION:Futbol · Trendyol Süper Lig · 34. Hafta\nMaç günü ve saat
+ i henüz kesinleşmedi\; takvimde tahmini bir günde tüm gün etkinliği 
+ olarak görünür. Kesinleşince etkinlik otomatik güncellenir.\nKaynak: 
+ TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pag
+ eId=29&macId=318087
 END:VEVENT
 END:VCALENDAR
