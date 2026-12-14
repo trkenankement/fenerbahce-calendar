@@ -376,15 +376,14 @@ DESCRIPTION:Futbol · UEFA Şampiyonlar Ligi · Lig Aşaması 6. Hafta\nSon
 END:VEVENT
 BEGIN:VEVENT
 UID:11895fb718cf80e2fd0e8550@fenerbahce-calendar
-DTSTAMP:20261213T195924Z
-LAST-MODIFIED:20261213T195924Z
-SEQUENCE:2
+DTSTAMP:20261214T080036Z
+LAST-MODIFIED:20261214T080036Z
+SEQUENCE:3
 SUMMARY:⚽ Fenerbahçe - Trabzonspor
 CATEGORIES:Fenerbahçe,Futbol,Trendyol Süper Lig
 DTSTART:20261213T160000Z
 DTEND:20261213T181500Z
 STATUS:CONFIRMED
-LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu\, İstanbul
 DESCRIPTION:Futbol · Trendyol Süper Lig · 15. Hafta\nSonuç: 3-1\nKaynak
  : TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?p
  ageId=29&macId=317916
