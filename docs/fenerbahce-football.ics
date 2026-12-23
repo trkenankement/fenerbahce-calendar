@@ -405,18 +405,18 @@ DESCRIPTION:Futbol · Trendyol Süper Lig · 16. Hafta\nSonuç: 0-0\nKaynak
 END:VEVENT
 BEGIN:VEVENT
 UID:5b2911f9ae96a70148513b0b@fenerbahce-calendar
-DTSTAMP:20261211T140501Z
-LAST-MODIFIED:20261211T140501Z
-SEQUENCE:1
+DTSTAMP:20261223T012552Z
+LAST-MODIFIED:20261223T012552Z
+SEQUENCE:2
 SUMMARY:⚽ Fenerbahçe - Erzincanspor
 CATEGORIES:Fenerbahçe,Futbol,Ziraat Türkiye Kupası
 DTSTART:20261222T173000Z
 DTEND:20261222T194500Z
 STATUS:CONFIRMED
 LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu\, İstanbul
-DESCRIPTION:Futbol · Ziraat Türkiye Kupası · 5. Tur\nKaynak: TFF (Türk
- iye Futbol Federasyonu) — https://www.tff.org/Default.aspx?pageId=29&mac
- Id=376879
+DESCRIPTION:Futbol · Ziraat Türkiye Kupası · 5. Tur\nSonuç: 6-1\nKayna
+ k: TFF (Türkiye Futbol Federasyonu) — https://www.tff.org/Default.aspx?
+ pageId=29&macId=376879
 END:VEVENT
 BEGIN:VEVENT
 UID:80273bade791c6f4c4df3005@fenerbahce-calendar
